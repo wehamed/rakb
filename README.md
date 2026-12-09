@@ -2,7 +2,7 @@
 
 ![RAKB | Bin Faraj](docs/brand/social-preview.png)
 
-[Project overview on Bin Faraj](https://binfaraj.tashgil.com/en/#project-rakb) ? Former repository name: `fleettrack-logistics`.
+[Project overview on Bin Faraj](https://binfaraj.tashgil.com/en/#project-rakb) · Former repository name: `fleettrack-logistics`.
 
 **Evidence note:** This README describes the source repository; it is not independent production acceptance or proof of live customer outcomes.
 
