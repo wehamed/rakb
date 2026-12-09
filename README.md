@@ -1,4 +1,10 @@
-# FleetTrack-Logistics
+# RAKB | ???
+
+![ RAKB ? Bin Faraj](docs/brand/social-preview.png)
+
+[Project overview on Bin Faraj](https://binfaraj.tashgil.com/en/#project-rakb) ? Former repository name: `fleettrack-logistics`.
+
+**Evidence note:** This README describes the source repository; it is not independent production acceptance or proof of live customer outcomes.
 
 **Real-Time Fleet & Logistics Management Suite**
 
@@ -60,8 +66,8 @@ flowchart LR
 - **Server-first rendering** — data access stays on the server; client components are limited to interactive widgets.
 - **RTL-native** — bilingual schema labels, Arabic typography (Cairo / Tajawal), persisted theme, configurable brand colors.
 
-[![CI](https://github.com/wehamed/fleettrack-logistics/actions/workflows/ci.yml/badge.svg)](https://github.com/wehamed/fleettrack-logistics/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/wehamed/fleettrack-logistics?style=flat-square)](https://github.com/wehamed/fleettrack-logistics/releases)
+[![CI](https://github.com/wehamed/rakb/actions/workflows/ci.yml/badge.svg)](https://github.com/wehamed/rakb/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/wehamed/rakb?style=flat-square)](https://github.com/wehamed/rakb/releases)
 ![Next.js](https://img.shields.io/badge/Next.js-16.2.10-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-19.2.4-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)
