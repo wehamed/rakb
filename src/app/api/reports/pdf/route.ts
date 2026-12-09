@@ -1,12 +1,17 @@
 import { NextRequest } from "next/server";
 import { getReportDataset } from "@/lib/reports-data";
 import { prisma } from "@/lib/prisma";
+import { getCurrentUser } from "@/lib/auth";
 import { filterByRange, computeSummary, buildStatementRows } from "@/lib/compute-reports";
 import { generateIncomeStatementPdf } from "@/lib/pdf-export";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(req: NextRequest) {
+  if (!(await getCurrentUser())) {
+    return new Response("Unauthorized", { status: 401 });
+  }
+
   const from = req.nextUrl.searchParams.get("from") ?? "";
   const to = req.nextUrl.searchParams.get("to") ?? "";
   if (!from || !to) {
