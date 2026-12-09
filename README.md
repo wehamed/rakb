@@ -1,6 +1,6 @@
-# RAKB | ???
+# RAKB | ركب
 
-![ RAKB ? Bin Faraj](docs/brand/social-preview.png)
+![RAKB | Bin Faraj](docs/brand/social-preview.png)
 
 [Project overview on Bin Faraj](https://binfaraj.tashgil.com/en/#project-rakb) ? Former repository name: `fleettrack-logistics`.
 
